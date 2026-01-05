@@ -102,6 +102,3 @@ These metrics help assess prediction accuracy and robustness.
 Aspiring Data Scientist  
 
 ---
-
-## ✅ Status
-Project completed and submission-ready.
